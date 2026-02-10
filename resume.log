@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  10 FEB 2026 07:04
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  10 FEB 2026 07:18
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -522,10 +522,10 @@ Package rerunfilecheck Info: File `resume.out' has not changed.
 (rerunfilecheck)             Checksum: 249C345D69421622B1E7D31A83FAA979;337.
  ) 
 Here is how much of TeX's memory you used:
- 15149 strings out of 473190
- 262284 string characters out of 5715801
- 677727 words of memory out of 5000000
- 38193 multiletter control sequences out of 15000+600000
+ 15151 strings out of 473190
+ 262343 string characters out of 5715801
+ 678755 words of memory out of 5000000
+ 38195 multiletter control sequences out of 15000+600000
  614451 words of font info for 62 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,11n,79p,300b,480s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -537,7 +537,7 @@ fb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/fontawesome5/FontAwes
 ome5Free-Solid.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfo
 nts/cm/cmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfon
 ts/cm/cmsy6.pfb>
-Output written on resume.pdf (1 page, 128729 bytes).
+Output written on resume.pdf (1 page, 140807 bytes).
 PDF statistics:
  74 PDF objects out of 1000 (max. 8388607)
  55 compressed objects within 1 object stream
