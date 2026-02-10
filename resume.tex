@@ -46,12 +46,15 @@
 }
 
 
-% custom font: helvetica-style
-\usepackage{tgheros}
+% custom font: Carlito (Calibri-compatible)
+\usepackage{carlito}
 \renewcommand*\familydefault{\sfdefault} 
 %% Only if the base font of the document is to be sans serif
 \usepackage[T1]{fontenc}
 
+% body text 10.5pt (was 11pt)
+\renewcommand{\normalsize}{\fontsize{10.5}{12.6}\selectfont}
+\normalsize
 
 \pagestyle{fancy}
 \fancyhf{} % clear all header and footer fields
@@ -80,8 +83,8 @@
 % TODO EBSERIES
 % sans serif sections (normalsize = same as body text)
 \titleformat{\section}{
-    \bfseries \vspace{2pt} \raggedright \normalsize
-}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-4pt}]
+    \bfseries \vspace{-4pt} \raggedright \normalsize
+}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-10pt}]
 
 % only for pdflatex
 % Ensure that generate pdf is machine readable/ATS parsable
@@ -143,16 +146,29 @@
     \\ \vspace{-3pt}
 \end{center}
 
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of California, Santa Cruz}{Jun 2023}
+      {Bachelor of Science in Computer Science}{Santa Cruz, CA}
+      	\resumeItemListStart
+    	\resumeItem {\textbf{Coursework}: Data Structures, Algorithms, Databases, Computer Systems, Machine Learning}
+        \resumeItem 
+            {\textbf{Research}: MIT Graybiel Lab (published author), MIT Media Lab (analyzed urban microbe spread)}
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
 %-----------EXPERIENCE-----------
 \section{EXPERIENCE}
   \resumeSubHeadingListStart
 
     \resumeSubheading
       {Box}{Dec 2024 -- Present}
-      {Software Engineer 2 (AI Platform)}{San Francisco, CA}
+      {Software Engineer III (AI Platform)}{San Francisco, CA}
       \resumeItemListStart
         \resumeItem{Built and scaled a production AI platform handling 30K WAU, delivering multi-document intelligence and support for major LLM providers}
-        \resumeItem{Led 0 -> 1 delivery of an agent with the ability to perform QA requests on video and audio up to 2 hours by using multi-modal embeddings and Google’s Gemini model}
+        \resumeItem{Led 0 -> 1 delivery of an agent with the ability to perform QA requests on video and audio up to 2 hours by using multi-modal embeddings and Google's Gemini model}
         \resumeItem{Reduced AI streaming latency by 2 seconds by implementing trie prefix filtering, significantly optimizing the client-side experience and filtering out harmful content}
         \resumeItem{Architected and deployed RAG capabilities for "Agents with Knowledge," implementing complex file permissioning logic to ensure secure context retrieval across all workflow types}
         \resumeItem{Designed and built a comprehensive E2E testing framework with parameterized coverage across all models and workflow types, catching numerous production issues before release and dramatically reducing incident rates}
@@ -161,26 +177,24 @@
 
     \resumeSubheading
       {Box}{Jun. 2023 -- Dec. 2024}
-      {Software Engineer 1 (Content and Workflow Automation)}{San Francisco, CA}
+      {Software Engineer II (Content and Workflow Automation)}{San Francisco, CA}
       \resumeItemListStart
         \resumeItem{Built and launched an interactive form builder with conditional logic now used by thousands of enterprise customers}
         \resumeItem{Led the design and implementation of the drag-and-drop form builder using React DnD, enabling dynamic form composition and real-time state updates while preserving submitter order and significantly improving UX over the legacy file request flow.}
         \resumeItem{Led the technical implementation of multipart form data for logo uploads, reducing upload times by 60 and enabling support for files >1MB, resolving a major customer-facing performance bottleneck.}
-
+ 
     \resumeItemListEnd
 
     \resumeSubheading
       {Esri}{Jun. 2021 -- Sep. 2021}
-      {Software Engineering Intern}{Remote}
+      {Software Engineering Intern}{Berkeley, CA}
       \resumeItemListStart
         \resumeItem{Built a transcoding telemetry system to multiplex real-time drone video and GPS data, enabling low-latency visualization of drone position and field-of-view for remote desktop pilots}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
 
-
 %-----------PROJECTS-----------
-
 \section{PROJECTS}
     \resumeSubHeadingListStart
       \resumeProjectHeading
@@ -197,32 +211,8 @@
             \resumeItem{Marketed the product and design process on {\href{https://www.youtube.com/watch?v=Ju32r7QJCzk}{\myuline {YouTube}}}; accumulated over \textbf{\$250 in sales} on {\href{https://gumroad.com/l/icons-by-harshibar}{\myuline {Gumroad}}}}
           \resumeItemListEnd
           
-      \resumeProjectHeading
-         {\textbf{CommonIntern}}{Sept. 2019 -- May 2020}
-          \resumeItemListStart
-            \resumeItem{Built a Python script to automatically apply to jobs on Glassdoor using BeautifulSoup and Selenium}
-            \resumeItem{\textbf{500 stars on \href{https://github.com/harshibar/common-intern}{\myuline {GitHub}}}; featured on {\href{https://hackaday.com/2020/05/30/job-application-script-automates-the-boring-stuff-with-python}{\myuline {Hackaday}}}; made the front page of {\href {https://www.reddit.com/r/Python/comments/gpaegj/i_was_tired_of_opening_100s_of_tabs_for/?utm_source=share}{\myuline {r/python}}} and {\href {https://www.reddit.com/r/programming/comments/dcmbzx/i_was_tired_of_opening_100s_of_tabs_for/}{\myuline {r/programming}}}}
-          \resumeItemListEnd
-          
     \resumeSubHeadingListEnd
 
-
-
-%-----------EDUCATION-----------
-\section {EDUCATION}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {Wellesley College}{Aug. 2014 -- May 2018}
-      {Bachelor of Arts in Computer Science and Pre-Med}{Wellesley, MA}
-      	\resumeItemListStart
-    	\resumeItem {\textbf{Coursework}: Data Structures, Algorithms, Databases, Computer Systems, Machine Learning}
-        \resumeItem 
-            {\textbf{Research}: MIT Graybiel Lab (published author), MIT Media Lab (analyzed urban microbe spread)}
-        \resumeItemListEnd
-  \resumeSubHeadingListEnd
-
-
-%
 %-----------PROGRAMMING SKILLS-----------
 \section{SKILLS}
  \begin{itemize}[leftmargin=0in, label={}]
